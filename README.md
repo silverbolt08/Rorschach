@@ -1,4 +1,6 @@
-# Picasso Visual Task Factory
+# Rorschach
+
+A verifiable visual-reasoning benchmark for vision models, rendered with the [Picasso](https://github.com/silverbolt08/Picasso) engine.
 
 The factory turns a numeric seed into a controlled visual reasoning experiment. Each seed produces canonical revenue rows for four regions across two quarters. Picasso renders those rows as a deterministic two-card dashboard PNG. A vision model receives only that PNG and a question. A separate verifier computes the correct answer from the rows and records row-level evidence, so every model reply is scored against the data rather than against another model. Each seed also yields two matched variants. The layout variant swaps the quarter cards and must keep the same answer. The data variant moves one cell across the target and must change the answer. Every run is saved as a replayable bundle.
 
